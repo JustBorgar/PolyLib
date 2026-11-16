@@ -62,16 +62,16 @@ Coming Soon.
 
 Couldn't find an asset you like? Here's some websites you can use to find assets and upload them yourself.
 
-| Website | Type | Description | License |
-|-|-|-|-|
-| [FreeSound](https://freesound.org/) | Audio | Most reliable source for game audio. | Multiple |
-| [itch.io](https://itch.io/game-assets) | Audio | Has a little bit of everything. | Multiple |
-| [OpenGameArt](https://opengameart.org/) | Audio | Same as above. | Multiple |
-| [Listen, copyleft, onward](https://www.listencopyleftonward.com/) | Music | Pasi Sivula's website, has some pretty iconic tracks. | [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) |
-| [Incompetech](https://incompetech.com/) | Music | Kevin MacLeod's website, likely has pretty much all the royalty free tracks you can think of. | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en) |
-| [GameAudioGDC](https://sonniss.com/gameaudiogdc/) | Sound Effects | Sonniss's collection of royalty-free sfx for GDC. | [#GameAudioGDC Bundle License](https://sonniss.com/gdc-bundle-license/) |
-| [Kenney's Collection](https://kenney.nl/assets/category:Audio) | Audio | Kenney's collection of game audios. | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| [AlienMelon's Collection](https://alienmelon.itch.io/audio) | Audio | AlienMelon's collection of game audios. | CC-BY 4.0 |
+| Website | Type | License |
+|-|-|-|
+| [FreeSound](https://freesound.org/) | Audio | Multiple |
+| [itch.io](https://itch.io/game-assets) | Audio | Multiple |
+| [OpenGameArt](https://opengameart.org/) | Audio | Multiple |
+| [Listen, copyleft, onward](https://www.listencopyleftonward.com/) | Music | [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) |
+| [Incompetech](https://incompetech.com/) | Music | [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en) |
+| [GameAudioGDC](https://sonniss.com/gameaudiogdc/) | Sound Effects | [#GameAudioGDC Bundle License](https://sonniss.com/gdc-bundle-license/) |
+| [Kenney's Collection](https://kenney.nl/assets/category:Audio) | Audio | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [AlienMelon's Collection](https://alienmelon.itch.io/audio) | Audio | CC-BY 4.0 |
 
 # Images
 
