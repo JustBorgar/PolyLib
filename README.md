@@ -111,6 +111,9 @@ Template:
 | <img src="URL" width="48" height="48"> | NAME | [ID](URL) |
 -->
 
+> [!Note]
+> List above may or may not be outdated due to the sheer amount of icons uploaded (and the fact I have to update the list by hand), you can find all uploads on the toolbox.
+
 > [!Tip]
 > Missing an icon? You can find the libraries used to upload from in the websites section.
 
@@ -123,13 +126,13 @@ Template:
 
 # Guidelines
 
-Wanna contribute your own uploads? Feel free to reach out to me on the devhub, below are the guidelines.
+Wanna contribute your own uploads? Feel free to contact me via discord or open a PR, below are the guidelines.
 
 * Non-commercial licenses won't be accepted, neither will copyrighted assets, nor assets without a license attached.
 * Submitted uploads must be marked as public so others can access them.
 * Only the types of assets already listed in the library will be accepted at the time.
 * Uploads must be properly named, and must disclose their license on the description.
   * Tracks should be named as follows "[Artist] - [Track]" (eg. "Kubbi - Ember"), this helps keep the library consistent and ensures artists are easy for devs to attribute.
-  * Descriptions should look something as follows: "Distributed by [AUTHOR] as part of [SOURCE] under [LICENSE], all rights reserved to them".
+  * Descriptions should look something as follows: "Distributed by [AUTHOR] on [SOURCE] under [LICENSE], all rights reserved to them".
 * If the platform ever gets a proper way to attach licenses to assets, you are required to attach it to all of your uploads.
 * Uploads must be human authored, content generated largely by AI will be rejected, it's artist blacklisted from future submissions and their previous uploads removed.
