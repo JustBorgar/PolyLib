@@ -44,6 +44,11 @@ Bigger UGC platforms gave devs the misconception of it being okay to just borrow
 | [Ember](https://kubbi.bandcamp.com/track/ember) | Kubbi | Ember | [243666](https://polytoria.com/store/243666) | CC BY-SA 4.0 | Electronic, Chiptune, Rock, Adventure |
 | [Overworld](https://kubbi.bandcamp.com/track/overworld) | Kubbi | Ember | [243667](https://polytoria.com/store/243667) | CC BY-SA 4.0 | Electronic, Chiptune, Rock, Adventure |
 | [Restoration](https://kubbi.bandcamp.com/track/restoration) | Kubbi | Ember | [244299](https://polytoria.com/store/244299) | CC BY-SA 4.0 | Electronic, Chiptune, Rock, Adventure |
+| [Charisma](https://elliothsu.bandcamp.com/track/charisma) | [Elliot Hsu](https://elliothsu.bandcamp.com) | Single | [268577](https://polytoria.com/store/268577) | CC BY 4.0 | Electronic, Happy |
+| [Stardreamer Skip!](https://elliothsu.bandcamp.com/track/stardreamer-skip) | Elliot Hsu | Single | [268578](https://polytoria.com/store/268578) | CC BY 4.0 | Electronic, Happy, Fantasy |
+| [Tokubetsu](https://elliothsu.bandcamp.com/track/tokubetsu) | Elliot Hsu | Single | [276342](https://polytoria.com/store/276342) | CC BY 4.0 | Electronic, Happy |
+| [Fairyland](https://elliothsu.bandcamp.com/track/fairyland) | Elliot Hsu | Single | [276480](https://polytoria.com/store/276480) | CC BY 4.0 | Electronic, Happy |
+| [Pichi Pichi☆Paradise!](https://elliothsu.bandcamp.com/track/pichi-pichi-paradise) | Elliot Hsu | Single | [276891](https://polytoria.com/store/276891) | CC BY 4.0 | Electronic, Happy, DnB |
 
 <!--
 Templates:
